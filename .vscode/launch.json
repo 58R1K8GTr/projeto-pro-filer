@@ -2,13 +2,13 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "Debug: Deepest File",
+            "name": "Debug: Test Find File by Name",
             "type": "debugpy",
             "request": "launch",
-            "module": "pro_filer",
+            "module": "pytest",
             "args": [
-                ".",
-                "deepest-file"
+                "tests/actions/test_find_file_by_name.py",
+                "-vv"
             ],
             "console": "integratedTerminal"
         }
