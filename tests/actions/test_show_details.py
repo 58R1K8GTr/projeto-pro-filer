@@ -1,4 +1,3 @@
-from unittest.mock import Mock
 import os
 from datetime import date
 from pro_filer.actions.main_actions import show_details  # NOQA
