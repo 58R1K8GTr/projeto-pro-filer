@@ -52,7 +52,7 @@ line_length = 79
 test = [
     "pytest-dependency@git+https://github.com/betrybe/pytest-dependency@984f9d7d083870d091e8862a9b9c33fdf815b8d9",
     "faker==18.9.0",
-    "pytest==7.3.1",
+    "pytest==9.0.3",
     "pytest-cov==4.1.0",
     "pytest-json==0.4.0",
 ]
